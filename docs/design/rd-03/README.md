@@ -2,6 +2,8 @@
 
 **Status:** menunggu persetujuan Product Owner. RD-04 belum dimulai.
 
+> Warna dan logo di dokumen ini digantikan oleh [RD-03.1](../rd-03.1/README.md). Struktur, tipografi, ruang, dan kepadatan tetap berlaku.
+
 Karakter Deep Forest & Lime, UX dari arah B, dan efisiensi arah A sekarang menjadi token dan komponen native. Setiap layar contoh disusun dari komponen yang sama.
 
 ![Layar mobile](board-1-mobile.png)
