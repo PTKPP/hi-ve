@@ -1,3 +1,7 @@
-:root { font: 1.15rem/1.55 system-ui,sans-serif; color:#133b32; background:#f4f8f5; }
+:root { font: 1.15rem/1.55 system-ui,sans-serif; color:#4F4A45; background:#ffffff; }
 main { max-width:48rem; margin:12vh auto; padding:1.5rem; }
-h1 { font-size:clamp(3rem,10vw,6rem); line-height:1; }
+h1 { line-height:1; margin:0 0 1.5rem; }
+.brand-logo { display:block; width:clamp(10rem,45vw,18.25rem); max-width:100%; height:auto; }
+@media (prefers-color-scheme: dark) {
+  :root { color:#F5F5F5; background:#151719; }
+}
